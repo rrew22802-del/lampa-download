@@ -1,5 +1,7 @@
 # Лампа: Ночная смена
 
-Скачать для Windows: [Lampa-0.7.0-PC.zip](https://github.com/rrew22802-del/lampa-download/releases/latest/download/Lampa-0.7.0-PC.zip)
+- Android: [Lampa-0.7.2-Android.apk](https://github.com/rrew22802-del/lampa-download/releases/download/v0.7.2/Lampa-0.7.2-Android.apk)
+- Windows: [Lampa-0.7.2-PC.zip](https://github.com/rrew22802-del/lampa-download/releases/download/v0.7.2/Lampa-0.7.2-PC.zip)
 
-Распакуйте архив и запустите Lampa.exe. Клавиатура или контроллер PlayStation.
+Android: откройте скачанный файл и разрешите установку из браузера.
+Windows: распакуйте архив и запустите Lampa.exe.
